@@ -1,0 +1,39 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+	<!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
+	<id>com.easytodo.EasyTodo</id>
+
+	<!-- Public plugin name should be written in Title Case.
+		 Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
+	<name>EasyTodo</name>
+
+	<version>1.0</version>
+
+	<!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
+	<vendor email="915952141@qq.com">LewisBai</vendor>
+
+	<!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
+		 Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
+	<description><![CDATA[
+        EasyTodo - 可交互的TODO List插件<br>
+        支持全局和项目两种模式的TODO管理，可以添加、编辑、删除和标记完成状态。
+        支持扫描项目中的TODO。
+        支持XXX/BUG/FIXME/HACK/TODO标签。
+    ]]></description>
+
+	<!-- Product and plugin compatibility requirements.
+		 Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+	<depends>com.intellij.modules.platform</depends>
+
+	<!-- Extension points defined by the plugin.
+		 Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
+	<extensions defaultExtensionNs="com.intellij">
+		<!-- 注册ToolWindow -->
+		<toolWindow
+				id="EasyTodo"
+				secondary="true"
+				anchor="right"
+				icon="/META-INF/pluginIcon.svg"
+				factoryClass="com.easytodo.easytodo.ui.TodoToolWindowFactory"/>
+	</extensions>
+</idea-plugin>
